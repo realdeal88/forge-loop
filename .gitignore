@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# generated each run
+runs/
+target/
+*.tsbuildinfo
+
+# session / workflow scaffolding — not part of the product
+.claude/
+LOG.md
+TRACKER.md
+GOALS.md
+MISTAKES.md
+DECISIONS.md
+RULES.md
+SESSION.md
+PROJECT.md
+HANDOFF.md
+NEEDS_DECISION.md
+.claude-session-state.md
+
+# local artifacts
+*.log
+probe.err
+.playwright-mcp/
+.DS_Store

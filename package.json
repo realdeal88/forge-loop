@@ -1,0 +1,21 @@
+{
+  "name": "forge-loop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous builder+auditor loop: one agent builds, an independent agent judges the real output and re-prompts it like a prompt engineer, until verifiable criteria pass.",
+  "scripts": {
+    "setup": "bunx playwright install chromium",
+    "loop": "bun run src/orchestrator.ts",
+    "watch": "bun run src/orchestrator.ts",
+    "smoke": "bun run src/streamtest.ts",
+    "window": "bun run src/window/server.ts"
+  },
+  "dependencies": {
+    "playwright": "latest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.0"
+  }
+}
