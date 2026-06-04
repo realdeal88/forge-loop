@@ -1,0 +1,91 @@
+{
+  "title": "Premium SaaS landing hero",
+  "criteria": [
+    {
+      "id": "single-h1",
+      "kind": "assert",
+      "description": "Exactly one <h1> on the page.",
+      "check": {
+        "type": "selectorCount",
+        "selector": "h1",
+        "min": 1,
+        "max": 1
+      }
+    },
+    {
+      "id": "headline-substantial",
+      "kind": "assert",
+      "description": "The h1 is a real headline of at least 12 characters.",
+      "check": {
+        "type": "textMatches",
+        "selector": "h1",
+        "pattern": ".{12,}"
+      }
+    },
+    {
+      "id": "subheadline",
+      "kind": "assert",
+      "description": "A supporting subheadline paragraph is present.",
+      "check": {
+        "type": "selectorExists",
+        "selector": "p"
+      }
+    },
+    {
+      "id": "cta-present",
+      "kind": "assert",
+      "description": "At least one button or link is present as a call to action.",
+      "check": {
+        "type": "selectorCount",
+        "selector": "a, button",
+        "min": 1
+      }
+    },
+    {
+      "id": "viewport-meta",
+      "kind": "assert",
+      "description": "A responsive viewport meta tag is set.",
+      "check": {
+        "type": "selectorExists",
+        "selector": "meta[name=\"viewport\"]"
+      }
+    },
+    {
+      "id": "no-mobile-overflow",
+      "kind": "assert",
+      "description": "No horizontal overflow at 390px viewport width.",
+      "check": {
+        "type": "viewportNoOverflow",
+        "width": 390
+      }
+    },
+    {
+      "id": "no-console-errors",
+      "kind": "assert",
+      "description": "The page loads with no console errors.",
+      "check": {
+        "type": "noConsoleErrors"
+      }
+    },
+    {
+      "id": "premium-dark",
+      "kind": "visual",
+      "description": "The hero uses a deliberate, premium dark visual treatment (not a default white page), with depth and a clear visual hierarchy."
+    },
+    {
+      "id": "prominent-cta",
+      "kind": "visual",
+      "description": "A single primary CTA button is clearly the focal action and is visually distinct from any secondary action."
+    },
+    {
+      "id": "polished-typography",
+      "kind": "visual",
+      "description": "Typography is intentional and premium: a large confident headline, comfortable line length, and a clear type scale — nothing cramped or default-looking."
+    },
+    {
+      "id": "social-proof",
+      "kind": "visual",
+      "description": "A social-proof signal is visible in the hero — e.g. a 'trusted by' line, recognizable company wordmarks, or a concrete usage stat — establishing credibility."
+    }
+  ]
+}
