@@ -98,4 +98,4 @@ See [`SPEC.md`](./SPEC.md) for the full design and the research behind it.
 
 ## License
 
-[MIT](./LICENSE)
+[CC BY-ND 4.0](./LICENSE)
