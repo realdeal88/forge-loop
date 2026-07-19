@@ -25,3 +25,4 @@ NEEDS_DECISION.md
 probe.err
 .playwright-mcp/
 .DS_Store
+graphify-out/
